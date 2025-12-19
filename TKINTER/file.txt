@@ -1,0 +1,5 @@
+('AHSAN MURTAZA', 'ahsanmurtaza2005@gmail.com', 'MALE', '0303-2932752', 1)
+('ASMA MURTAZA', 'asma@gmail.com', 'female', '0301-27119767', 1)
+('Ahsan', 'ahsan@gmail.com', 'male', '021-36991159', 1)
+('d', 'dsdsff', 'ihihi', 'jjh', 0)
+('d', '', '', '', 0)
